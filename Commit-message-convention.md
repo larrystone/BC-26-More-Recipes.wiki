@@ -8,8 +8,6 @@ Any line of the commit message cannot be longer than **100 characters!** This al
 <BLANK LINE>
 <footer>
 ```
-These rules are adopted from [the AngularJS commit convention](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/).
-
 #### Message Header
 ***
 The message header is a single line that contains succinct description of the change containing a **type**, an optional **scope** and a **subject**.
